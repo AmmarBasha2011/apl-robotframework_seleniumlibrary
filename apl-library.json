@@ -1,0 +1,20 @@
+{
+  "name": "robotframework_seleniumlibrary",
+  "package": "robotframework-seleniumlibrary",
+  "version": "1.0.0",
+  "title": "مكتبة robotframework_seleniumlibrary — مكتبة SeleniumLibrary للغة APL للغة APL",
+  "description": "مكتبة SeleniumLibrary للغة APL. كلمات عربية للغة APL تلف حزمة SeleniumLibrary.",
+  "entry": "robotframework_seleniumlibrary_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "robotframework-seleniumlibrary"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "robotframework_seleniumlibrary"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-robotframework_seleniumlibrary"
+}
